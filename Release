@@ -1,0 +1,29 @@
+Origin: 莫忘原生详情隔离测试
+Label: 原生详情仅预览（勿安装）
+Suite: stable
+Codename: iphoneos
+Version: 0.0.1
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Isolated native depiction preview; no installable debs
+Date: Mon, 30 Nov 2026 15:47:19 +0000
+MD5Sum:
+ 4f273f3599742747cde17865962d729f 1540 Packages
+ 0ad3eefe26893320d8ba4214be78da7e 661 Packages.gz
+ b1b7173f37c61739759e0184b95d8886 804 Packages.bz2
+ e013068ced2a8e4286ee1aa8cc755f92 680 Packages.xz
+SHA1:
+ 8b7723aa726d12d065e9ae7b32832629f17de035 1540 Packages
+ 59201c42e29302d931e25bf7afd208c14b88e083 661 Packages.gz
+ 36a76f3f6497bbb8399ef9004c5f02915ba43a31 804 Packages.bz2
+ 84e447c76f965e0adef04186fb31321c8baca2a6 680 Packages.xz
+SHA256:
+ d141ed3f09ffaf3c3603fcfc36f5529197538bb6ce5b063b151d33592368340a 1540 Packages
+ f69c41e8feb46561d8bd74a91a42a701e5bcc2e9f7274b2968a778c5ab7d735f 661 Packages.gz
+ 186d596700727b90fb28982dcbe3482eecbd92650fc8f2d700d1cd9cae05b110 804 Packages.bz2
+ 66fa7fbcb1b0fdf0c2b1c67be9a8ae63a2cfb43aefc4977cda8449fedcffc3b1 680 Packages.xz
+SHA512:
+ c7c689cb4e531d7016a2fa038113a1cb4aa599bef387584ff612bca44144d3f7ad825afe53371c5facd6e9108ffbe30c0cc8fd3a1acafc077f480f3b5b5b6a33 1540 Packages
+ 8dfe69cc2e1a42a1d7652657f385675cb7e3fa69f87dcc1adb19ef380d16c9bb227c599caee6699848803753ce0ff45859db8e5d8ff5fc676806b03f4e2f5a5b 661 Packages.gz
+ da82da69e0fd8d5c93327ea0235e10822c772b4d4bc6d3fc3074d6cf6068a81ed54566ea3656978bd98a9f8b3075ebe922ff85cab6434783f24fe6c70f54a93b 804 Packages.bz2
+ fd47ba6d9663774eef160ba4f88275e7ec9f82865ce80093a299cb58c80d3bbb59ee1cb281be22f5b18fe4cf98439aaaec0b5fad6e0603df3a82395277c62ba4 680 Packages.xz

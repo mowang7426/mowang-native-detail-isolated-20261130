@@ -1,0 +1,60 @@
+{
+  "class": "DepictionTabView",
+  "tintColor": "#7060E8",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionLabelView",
+          "text": "⚠️ 隔离源测试记录：仅供详情预览，勿安装。此处无 Deb 文件。",
+          "numberOfLines": 0
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "关于此插件"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 曾牛-分屏🐮 · 仅供详情预览，勿安装\n\n曾牛分屏：实时 App 小窗、多任务与手势控制。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本 / 架构",
+          "text": "5.4.8 / iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包标识",
+          "text": "com.mowang.preview.native.zengniu（源包仅作样本，勿安装）"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "更新日志"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Catalog 未提供更新日志；不根据版本号推断变更。",
+          "numberOfLines": 0
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "下载请求统计"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "原生 JSON 不显示实时数字。点击下方按钮访问正式源既有 HTML 统计页；下载请求计数不等于安装数，且可能缓存。",
+          "numberOfLines": 0
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "查看网页与实时统计 ↗",
+          "action": "https://mowang-repo.pages.dev/depictions/auto/com.zengniu.splitview--5.4.8--iphoneos-arm64--7cfd06fb4bd6d2e8--9950a6b74553ea42/index.html",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

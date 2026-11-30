@@ -1,0 +1,28 @@
+Package: com.mowang.preview.native.zengniu
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: 莫忘隔离测试 <noreply@example.invalid>
+Name: 【仅供详情预览·勿安装】曾牛-分屏🐮
+Section: 测试/仅供预览
+Description: Sileo 原生详情隔离验证样本，仅供详情预览，勿安装。
+ 此包无 Deb 文件，不能安装；按钮跳转正式 HTML 页面查看实时统计。
+Filename: unavailable/zengniu.deb
+Depends: com.mowang.native-preview-never-installable
+SileoDepiction: https://mowang7426.github.io/mowang-native-detail-isolated-20261130/depictions/zengniu/sileo.json
+Depiction: https://mowang-repo.pages.dev/depictions/auto/com.zengniu.splitview--5.4.8--iphoneos-arm64--7cfd06fb4bd6d2e8--9950a6b74553ea42/index.html
+Tag: purpose::testing
+
+Package: com.mowang.preview.native.actra
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: 莫忘隔离测试 <noreply@example.invalid>
+Name: 【仅供详情预览·勿安装】Actra
+Section: 测试/仅供预览
+Description: Sileo 原生详情隔离验证样本，仅供详情预览，勿安装。
+ 此包无 Deb 文件，不能安装；按钮跳转正式 HTML 页面查看实时统计。
+Filename: unavailable/actra.deb
+Depends: com.mowang.native-preview-never-installable
+SileoDepiction: https://mowang7426.github.io/mowang-native-detail-isolated-20261130/depictions/actra/sileo.json
+Depiction: https://mowang-repo.pages.dev/depictions/auto/com.mlgm.actra--1.4.1--iphoneos-arm64e--832635f8bb46e551--3c39360417301e0e/index.html
+Tag: purpose::testing
+
